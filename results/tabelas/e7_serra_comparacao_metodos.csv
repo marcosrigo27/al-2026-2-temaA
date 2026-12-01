@@ -1,0 +1,7 @@
+horizonte,referencia,previsoes_validas,delta_brier_markov_menos_referencia,delta_log_markov_menos_referencia,markov_melhor_brier,markov_melhor_log
+1,persistencia,156,-0.0100167794053735,-0.85904247493069,True,True
+1,climatologia,156,-0.509534926200752,-0.922410869095625,True,True
+4,persistencia,153,-0.144458389088056,-2.94289985208686,True,True
+4,climatologia,153,-0.275720098383665,-0.511245421962939,True,True
+8,persistencia,149,-0.346904664895797,-5.10090092246459,True,True
+8,climatologia,149,-0.117058674622954,-0.23506041450345,True,True

@@ -1,0 +1,3 @@
+localidade,codigo_ibge,transicoes_treino,lambda2_treino,meia_vida_treino,horizonte_maximo,previsoes_validas_total,grafico_2024_gerado
+serra,3205002,416,0.850317009272481,4.2748324342964,8,1374,True
+vila_velha,3205200,416,0.834149855513704,3.82231572541252,8,1374,True

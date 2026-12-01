@@ -1,0 +1,2 @@
+localidade,codigo_ibge,treino_ano_inicial,treino_ano_final,teste_ano_inicial,teste_ano_final,registros_validos_treino,registros_validos_teste,transicoes_treino,segmentos_treino,primeira_data_treino,ultima_data_treino,primeira_data_teste,ultima_data_teste,alpha_laplace,piso_log,lambda2_treino,meia_vida_treino,previsoes_validas_total,verificacao_probabilidades,verificacao_sem_vazamento
+vila_velha,3205200,2015,2022,2023,2025,417,157,416,1,2015-01-04,2022-12-25,2023-01-01,2025-12-28,0.5,1e-06,0.834149855513704,3.82231572541252,1374,True,True
