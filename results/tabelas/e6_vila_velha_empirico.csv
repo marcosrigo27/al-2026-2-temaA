@@ -1,0 +1,2 @@
+localidade,episodios_identificados,episodios_completos,episodios_censurados,terminaram_verde,terminaram_vermelho,proporcao_empirica_vermelho,ic95_inferior,ic95_superior,probabilidade_teorica_vermelho,diferenca_empirica_teorica,teorica_dentro_ic95
+vila_velha,16,15,1,8,7,0.466666666666667,0.248095353657374,0.698830199745016,0.38596491228104,0.0807017543856262,True

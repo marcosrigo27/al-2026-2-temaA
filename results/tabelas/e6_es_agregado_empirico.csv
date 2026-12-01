@@ -1,0 +1,2 @@
+localidade,episodios_identificados,episodios_completos,episodios_censurados,terminaram_verde,terminaram_vermelho,proporcao_empirica_vermelho,ic95_inferior,ic95_superior,probabilidade_teorica_vermelho,diferenca_empirica_teorica,teorica_dentro_ic95
+es_agregado,795,783,12,575,208,0.265644955300128,0.235907024272412,0.297671187849183,0.292718183460956,-0.0270732281608287,True
