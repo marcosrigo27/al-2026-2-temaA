@@ -1,0 +1,2 @@
+G2,G2_scipy,discrepancia,graus_liberdade,valor_critico_95,p_valor,rejeitar_H0,conclusao,transicoes_A,transicoes_B,alpha_modelagem,suavizacao_no_teste_G2
+180.1080317797919,180.10803177979182,8.526512829121202e-14,11,19.67513757268249,9.737490153495344e-33,True,Rejeitar H0: evidência de sazonalidade,22308,22386,0.5,False

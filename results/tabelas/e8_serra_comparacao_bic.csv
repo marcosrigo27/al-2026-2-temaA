@@ -1,0 +1,3 @@
+modelo,log_verossimilhanca,parametros_livres,contextos_observados,contextos_possiveis,observacoes,BIC
+primeira_ordem,-213.101162930731,12,4,4,572,502.39199375802
+segunda_ordem,-193.841948588312,48,15,16,572,692.442568762855
